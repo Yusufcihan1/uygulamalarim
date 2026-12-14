@@ -156,7 +156,7 @@
   {
     "id": "mihenk",
     "name": "Mihenk",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "platform": "Windows",
     "kind": "installer",
     "date": "2026-12-14",
@@ -168,9 +168,9 @@
       "Claude ile analiz (kendi API anahtarınla)"
     ],
     "icon": "icons/mihenk.png",
-    "size": 250533943,
-    "sha256": "9285d19f928442ace277f52e64267285666be98e5f3fc01a99480b6ac5cdcace",
-    "download": "https://github.com/Yusufcihan1/uygulamalarim/releases/download/mihenk-v0.1.5/Mihenk-0.1.5.exe",
+    "size": 250534686,
+    "sha256": "6320db346b707191841bf1ab84f689e1f058ffa75cfa353a72f6ef1e0ebfb506",
+    "download": "https://github.com/Yusufcihan1/uygulamalarim/releases/download/mihenk-v0.1.6/Mihenk-0.1.6.exe",
     "release": "https://github.com/Yusufcihan1/uygulamalarim/releases?q=mihenk"
   }
 ]
