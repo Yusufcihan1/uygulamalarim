@@ -156,10 +156,10 @@
   {
     "id": "mihenk",
     "name": "Mihenk",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "platform": "Windows",
     "kind": "installer",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "description": "MT5 verisiyle grafik, Pine Script ve manuel backtest uygulaması",
     "features": [
       "MT5'ten otomatik veri ve canlı akış",
@@ -168,9 +168,9 @@
       "Claude ile analiz (kendi API anahtarınla)"
     ],
     "icon": "icons/mihenk.png",
-    "size": 250534686,
-    "sha256": "6320db346b707191841bf1ab84f689e1f058ffa75cfa353a72f6ef1e0ebfb506",
-    "download": "https://github.com/Yusufcihan1/uygulamalarim/releases/download/mihenk-v0.1.6/Mihenk-0.1.6.exe",
+    "size": 250526648,
+    "sha256": "e5d92162579ed2e092db7966b6cc55f9553d57cb6c91eb49a60c68660461e821",
+    "download": "https://github.com/Yusufcihan1/uygulamalarim/releases/download/mihenk-v0.1.7/Mihenk-0.1.7.exe",
     "release": "https://github.com/Yusufcihan1/uygulamalarim/releases?q=mihenk"
   }
 ]
